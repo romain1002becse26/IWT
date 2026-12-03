@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+    <a href="https://www.chitkara.edu.in">Chitkara University</a>
+    <br>
+    <a href="https://www.google.com" target="_blank">Google_blank</a>
+    <br>
+    <a href="https://www.chitkara.edu.in" target="_parent">Chitkara University_parent</a>
+    <br>
+    <a href="https://www.google.com" target="_self">Google_self</a>
+    <br>
+    <a href="https://www.chitkara.edu.in" target="_top">Chitkara University_top</a>
+    <br>
+
+    <h1>Output:</h1>
+    <a href="/html/">HTML</a> | <a href="/css/">CSS</a> | <a href="/js/">JavaScript</a> | <a href="/jquery/">jQuery</a>
+    </nav>
+    <br>
+    <a href="#contact">Contact Section</a><br>
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus officiis provident alias obcaecati repudiandae id modi saepe, tempora, sunt praesentium eius vel neque nihil ipsa inventore? Nostrum ea harum delectus eius quia expedita veniam dolore quo vero laudantium, error suscipit odio atque ducimus possimus commodi vel nihil, fugit cumque excepturi consequuntur distinctio et! Sit, quae, odit temporibus odio aliquam facilis ab qui nihil nesciunt soluta iste voluptatibus distinctio optio dolorem voluptates! Corporis accusamus, pariatur officia vitae, aliquam animi necessitatibus enim soluta iusto quo alias eius? Aliquam illum, necessitatibus consectetur, eaque velit recusandae beatae voluptas temporibus corporis architecto quidem doloribus illo modi facere dolores autem expedita, odit ratione accusamus repudiandae nesciunt! Illum ullam optio vel ut. Recusandae sunt soluta ratione. Quam ut aut dolore maxime labore, consectetur amet molestiae laboriosam consequatur earum dicta provident quae itaque impedit dignissimos illo non, tempora distinctio totam! Iusto magnam numquam natus consequuntur expedita repellendus qui, voluptas consequatur minus perferendis! Neque consequatur sint dolores, fugit eius cupiditate ab voluptatem dolor assumenda officiis! Tempora, facere? Et doloribus tenetur laudantium ut! Unde natus tempore iure vitae adipisci quas porro, provident quam laborum nostrum sequi id quaerat, veniam illo vero consectetur. Sit necessitatibus optio minus corrupti! Id dolorem ea hic ut veritatis impedit voluptatum! Nesciunt ad, nobis esse sequi sapiente inventore saepe assumenda harum ratione, aliquid iste odio, veritatis hic eos voluptatum expedita ab corrupti laborum voluptates. Optio cum unde ab quas placeat doloribus ipsa quia commodi in. Ex laborum libero quis doloremque hic illo totam repudiandae eum cum. Vitae velit debitis fuga ex accusamus eos nostrum est! Hic, quos! Tempora reprehenderit, quod non aspernatur asperiores aliquam voluptate sint fugit, laborum qui pariatur. Dolore enim molestiae, rerum itaque sapiente cupiditate error impedit, doloribus, eveniet tempore quaerat. Minus culpa itaque modi cupiditate ex dolor, quidem, optio assumenda excepturi id reiciendis facilis magni saepe alias ipsam nam sint ducimus commodi repellat deleniti aperiam quod adipisci! Eaque aperiam, perspiciatis temporibus commodi officia adipisci officiis sint quaerat corrupti! Suscipit distinctio, accusamus porro quasi perferendis impedit recusandae vitae voluptas voluptatibus, itaque facere, corrupti inventore quos nobis totam excepturi fuga. Temporibus, suscipit. Cum perspiciatis impedit repudiandae fugit iusto iste esse, expedita beatae deserunt tenetur alias. Necessitatibus hic inventore ratione temporibus culpa possimus eius expedita quis ullam, reiciendis laudantium incidunt ut amet optio, impedit, fugiat corrupti animi voluptates doloribus quibusdam atque adipisci quaerat iure. Quisquam, minima eaque ea perferendis sint voluptatum sunt ex explicabo fuga in magni vel neque quae! Veritatis aut, placeat sunt minima eius harum? Autem cupiditate alias distinctio sit saepe ea esse harum dicta enim architecto tempore quis maxime reprehenderit numquam labore impedit aperiam dignissimos beatae deserunt provident molestiae, ut placeat nihil modi. Nesciunt distinctio exercitationem, rem in assumenda sed dicta voluptatum accusantium, impedit consectetur temporibus quas, nostrum modi. Dolor id consectetur magni laudantium eum deleniti ab, inventore deserunt iste molestiae excepturi minus omnis quisquam, non vitae obcaecati suscipit provident rerum dignissimos magnam, ad illo distinctio fugit velit. Minus illum voluptatem reiciendis optio repellendus vel, temporibus quas, tenetur dicta aliquid iste sapiente.
+    <h2 id="contact">Contact Us</h2>
+    
+</body>
+</html>
