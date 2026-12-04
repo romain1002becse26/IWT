@@ -1,0 +1,9 @@
+.box {
+    border: 2px solid black;
+    width: 80%;
+}
+
+h2 {
+    color: green;
+    text-decoration: underline;
+}

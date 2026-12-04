@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 10px;
+        }
+        header {
+            background: lightblue;
+            text-align: center;
+            padding: 20px;
+        }
+        .news {
+            display: flex;
+            gap: 10px;
+        }
+        article {
+            background: lightgray;
+            padding: 15px;
+            width: 30%;
+        }
+        @media (max-width: 600px) {
+            .news {
+                flex-direction: column;
+            }
+
+            article {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Daily News</h1>
+    </header>
+    <main class="news">
+        <article>
+            <h2>Sports</h2>
+            <p>Latest sports news.</p>
+        </article>
+        <article>
+            <h2>Technology</h2>
+            <p>Latest technology news.</p>
+        </article>
+        <article>
+            <h2>World</h2>
+            <p>Latest world news.</p>
+        </article>
+    </main>
+</body>
+</html>

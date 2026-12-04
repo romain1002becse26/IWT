@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+        .card {
+            width: 200px;
+            padding: 20px;
+            margin: 30px auto;
+            background: lightblue;
+            transition: 0.5s;
+        }
+        .card:hover {
+            transform: scale(1.1);
+        }
+        button {
+            padding: 10px 20px;
+            transition: 0.3s;
+        }
+        button:hover {
+            transform: translateY(-5px);
+            background: green;
+            color: white;
+        }
+        img {
+            width: 150px;
+            animation: move 2s infinite;
+        }
+        @keyframes move {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            50% {
+                transform: rotate(10deg);
+            }
+
+            100% {
+                transform: rotate(0deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>My Website</h1>
+    <img src="image.jpg" alt="Product">
+    <div class="card">
+        <h2>Product Card</h2>
+        <p>Hover over me!</p>
+    </div>
+    <button>Buy Now</button>
+    </body>
+</html>
